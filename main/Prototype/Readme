@@ -1,0 +1,42 @@
+SensorLLM (Gemini) – Stage‑2 Prototype
+
+This repository demonstrates a Stage‑2 SensorLLM prototype using the Gemini API to perform Human
+Activity Recognition (HAR) from wearable sensor summaries via few‑shot prompting.
+
+The guide below walks through the setup on Windows PowerShell .
+
+1. Prerequisites
+Install Python 3.10+
+
+2. Project Structure
+After downloading or cloning the project, your folder structure should look like this (folder names matter):
+
+
+sensorllm-gemini/
+├─ data/
+│  ├─ mhealth_train_qa_stage2_cls.json
+│  └─ mhealth_test_qa_stage2_cls.json
+├─ src/
+│  ├─ run_gemini_stage2.py
+│  └─ requirements.txt
+
+3. Create a Virtual Environment. This keeps project dependencies isolated.
+
+cd src
+python-m venv .venv
+
+4. Activate the Virtual Environment
+
+.\.venv\Scripts\Activate.ps1
+
+5.  Install Dependencies. With the virtual environment active:
+python-m pip install--upgrade pip
+pip install-r requirements.txt
+
+6.  Set the API Key (Required Each Terminal Session)
+ 
+$env:GEMINI_API_KEY="PASTE_API_KEY_HERE"
+
+7. Run the python file
+
+run_gemini_stage2.py
